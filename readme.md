@@ -31,11 +31,65 @@ a single application.
 
 ## Technology Stack
 
-- React
-- TypeScript
-- Tailwind CSS
-- Supabase
-- YouTube Data API
+- Python — Core application and analytics engine
+- CustomTkinter — Desktop graphical user interface
+- YouTube Data API v3 — Video and channel data retrieval
+- Pandas — Data processing and analysis
+- SQLite — Local data caching
+- OpenPyXL — Excel data export
+- Pillow — Video thumbnail processing
+- Multithreading — Background task execution
+
+
+## Installation
+
+### Prerequisites
+
+- Python 3.10 or later (recommended)
+- Git
+- A YouTube Data API v3 key
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Bnzrr/YTB-FIND.git
+cd YTB-FIND
+```
+
+### 2. Install dependencies
+
+```bash
+pip install customtkinter google-api-python-client pandas openpyxl pillow httplib2
+```
+
+### 3. Configure the YouTube API
+
+1. Visit https://console.cloud.google.com/
+2. Create a new Google Cloud project.
+3. Enable the YouTube Data API v3.
+4. Create an API key in the Credentials section.
+5. Restrict the API key to the YouTube Data API v3.
+
+### 4. Launch the application
+
+```bash
+python youtube_analytics.py
+```
+
+Enter your YouTube API key in the application interface
+and start exploring YouTube videos and niches.
+
+### Security
+
+Never share your personal API key or commit it
+to a public GitHub repository.
+
+### API Usage
+
+The application is subject to YouTube Data API quotas.
+Large-scale searches may consume a significant portion
+of the available daily quota.
+
 
 ## Target Audience
 
