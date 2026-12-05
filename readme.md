@@ -15,6 +15,10 @@ YTB-FIND aims to simplify this process by centralizing video
 discovery, performance analysis, and niche research within
 a single application.
 
+## Application Preview
+
+![YTB-FIND Dashboard](./Capture.PNG)
+
 ## Core Objectives
 
 - Discover promising and underserved YouTube niches.
@@ -91,3 +95,4 @@ to make informed, data-driven decisions.
 
 The ultimate goal is to make advanced content research accessible
 regardless of a creator's budget or technical expertise.
+
