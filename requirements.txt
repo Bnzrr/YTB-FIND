@@ -1,0 +1,6 @@
+customtkinter
+google-api-python-client
+pandas
+openpyxl
+pillow
+httplib2
