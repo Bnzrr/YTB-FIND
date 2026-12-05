@@ -59,7 +59,7 @@ cd YTB-FIND
 ### 2. Install dependencies
 
 ```bash
-pip install customtkinter google-api-python-client pandas openpyxl pillow httplib2
+pip install -r requirements.txt
 ```
 
 ### 3. Configure the YouTube API
