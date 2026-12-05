@@ -99,31 +99,43 @@ of the available daily quota.
 - Digital marketing professionals
 - Small content production teams
 
-## Development Roadmap
+## Development Roadmap — 2027
 
-### Phase 1 — Core functionality
-- [ ] Improve video discovery and filtering.
-- [ ] Optimize YouTube API integration.
-- [ ] Improve data collection and storage.
-- [ ] Refine the user interface.
+### January — Stability and reliability
+- [ ] Improve error handling.
+- [ ] Optimize YouTube API quota consumption.
+- [ ] Introduce automated tests.
 
-### Phase 2 — Advanced analytics
-- [ ] Develop advanced outlier detection algorithms.
+### February — Advanced video analytics
+- [ ] Improve outlier detection algorithms.
+- [ ] Develop video performance scoring.
+- [ ] Introduce advanced search filters.
+
+### March — Niche discovery
 - [ ] Implement niche opportunity scoring.
-- [ ] Introduce competitor analysis.
-- [ ] Improve content trend detection.
+- [ ] Develop competition analysis.
+- [ ] Improve emerging trend detection.
 
-### Phase 3 — AI-powered research
-- [ ] Introduce AI-assisted video analysis.
-- [ ] Identify recurring patterns in successful content.
+### April — AI-powered features
+- [ ] Introduce AI-assisted content analysis.
+- [ ] Identify patterns in high-performing videos.
 - [ ] Generate actionable content insights.
-- [ ] Automate repetitive research workflows.
 
-### Phase 4 — Community and sustainability
-- [ ] Publish comprehensive technical documentation.
-- [ ] Implement automated testing.
-- [ ] Improve security and performance.
-- [ ] Encourage community feedback and contributions.
+### May — User experience
+- [ ] Improve dashboard design and usability.
+- [ ] Introduce advanced data visualization.
+- [ ] Improve Excel export capabilities.
+
+### June — Community and distribution
+- [ ] Release standalone Windows executables.
+- [ ] Publish comprehensive user documentation.
+- [ ] Collect and implement community feedback.
+- [ ] Publish the first stable release (v1.0).
+
+## Long-Term Vision
+
+Build a free, sustainable, community-driven alternative
+to expensive YouTube research and analytics platforms.
 
 ## Project Status
 
